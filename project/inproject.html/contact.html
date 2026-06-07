@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Mudit Pathak for web development projects and collaborations.">
+    <title>Contact | Mudit Pathak</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"><img src="image.png" alt=""><sup>Mudit Pathak</sup></a>
+        </div>
+
+        <nav class="navbar">
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+
+    </header>
+
+    <section class="contact-page">
+        <div class="contact-wrapper">
+            <div class="contact-card">
+                <h1>Contact Me</h1>
+                <p>Have a question or want to work together? Fill out the form below.</p>
+            
+            <!-- Accessible Form -->
+            <form >
+                
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required autocomplete="name" aria-required="true" required>
+              
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" name="mobile" required autocomplete="tel" aria-required="true"
+                        pattern="[0-9]{10}" maxlength="10" required>
+                
+                
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" aria-required="true"
+                        required>
+                
+
+                
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true" required></textarea>
+                
+               
+                    <button type="submit" ">Send Message</button>
+            </div>
+            </form>
+        </div>
+    </section>
+
+
+
+</body>
+
+</html>
